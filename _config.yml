@@ -1,0 +1,27 @@
+title: Local Business Partnership Playbook
+description: >-
+  A free, plain-English guide for small business owners on finding a local
+  business that complements yours, approaching the owner, and what to say in
+  the first email.
+lang: en-US
+url: https://locallinkmatch.github.io
+baseurl: /local-business-partnership-playbook
+
+theme: jekyll-theme-primer
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+
+# README.md is the home page (jekyll-readme-index), so it reads the same on
+# GitHub and on the site.
+relative_links:
+  enabled: true
+  collections: false
+
+exclude:
+  - LICENSE
+  - .gitignore
