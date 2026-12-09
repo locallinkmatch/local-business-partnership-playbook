@@ -30,6 +30,7 @@ Now turn each kind of business into names. Start with the people closest to your
 - **Your suppliers and trade counter staff.** The person at the supply house or wholesaler knows which local businesses are busy, pay on time, and do good work.
 - **Google Maps.** Search the kind of business plus your town, and read beyond the top three. A business with steady recent reviews that mention specific jobs is usually a working business, not just a listing.
 - **Local groups.** The chamber of commerce, your business improvement association, trade associations, and neighborhood Facebook groups. Here you can see how an owner talks to people before you ever contact them.
+- **A matching service.** [LocalLinkMatch](https://locallinkmatch.com) suggests complementary businesses near you, based on the services and location on your website.
 - **People you already refer to.** If you already send customers to someone and it goes well, that is your first partner. You don't need to find them, only to make it official.
 
 Keep the list in a spreadsheet with the business, the owner's or manager's name, how you found them, and the one sentence connecting you (see the test below).
