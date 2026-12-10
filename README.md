@@ -29,7 +29,7 @@ If you read nothing else, this is the method:
 
 ## Doing the searching for you
 
-Finding the right business is usually the slow part, because you have to know which trades connect to yours and then find the good ones nearby. [LocalLinkMatch](https://locallinkmatch.com) does that step: it scans your website for your services and location and suggests nearby businesses whose work connects to yours. Everything in this playbook works the same with or without it.
+Finding the right business is usually the slow part, because you have to know which trades connect to yours and then find the good ones nearby. [LocalLinkMatch](https://locallinkmatch.com) does that step. It matches local businesses whose services fit together, such as a roofer and a gutter installer, or a realtor and a home inspector, so they can refer customers and create useful content together. It reads the services and location on your website and suggests nearby businesses whose work connects to yours. Everything in this playbook works the same with or without it.
 
 ## Using this material
 
