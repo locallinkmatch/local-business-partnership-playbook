@@ -9,8 +9,13 @@ baseurl: /local-business-partnership-playbook
 
 theme: jekyll-theme-primer
 
-# jekyll-seo-tag: publisher info for the JSON-LD and meta tags
-author: LocalLinkMatch
+# jekyll-seo-tag: publisher info for the JSON-LD and meta tags. Same name,
+# address and logo as the Organization that locallinkmatch.com itself declares.
+author:
+  name: LocalLinkMatch
+  type: Organization
+  url: https://locallinkmatch.com/
+logo: https://locallinkmatch.com/logo.svg
 social:
   name: LocalLinkMatch
   links:
