@@ -16,6 +16,10 @@ author:
   type: Organization
   url: https://locallinkmatch.com/
 logo: https://locallinkmatch.com/logo.svg
+# Search Console (URL-prefix property under the account that holds locallinkmatch.com).
+# jekyll-seo-tag prints it as a meta tag on every page; removing it unverifies the site.
+webmaster_verifications:
+  google: N7HF7uq-xKZUqWa3nBCc5gxhcRRvOEdJq_7jvOSS8Uk
 social:
   name: LocalLinkMatch
   links:
