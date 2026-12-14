@@ -31,6 +31,11 @@ If you read nothing else, this is the method:
 
 Finding the right business is usually the slow part, because you have to know which trades connect to yours and then find the good ones nearby. [LocalLinkMatch](https://locallinkmatch.com) does that step. It matches local businesses whose services fit together, such as a roofer and a gutter installer, or a realtor and a home inspector, so they can refer customers and create useful content together. It reads the services and location on your website and suggests nearby businesses whose work connects to yours. Everything in this playbook works the same with or without it.
 
+## More free resources
+
+- [LocalBusiness schema templates](https://github.com/locallinkmatch/local-business-schema-templates): copy-paste JSON-LD for 33 local trades, each using the most specific schema.org type.
+- [Free Local Business Marketing Tools](https://github.com/locallinkmatch/free-local-business-marketing-tools): a list of free tools for local SEO, listings, reviews and partnerships.
+
 ## Using this material
 
 You are welcome to copy, adapt, and share these guides and templates, including in your own business, your newsletter, or your training material. The text is licensed under [CC BY 4.0](LICENSE): credit this playbook with a link when you republish it.
